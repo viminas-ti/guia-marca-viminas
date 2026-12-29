@@ -51,6 +51,7 @@ material oficial.
 ```
 guia-marca-viminas/
 ├── README.md                                  ← este arquivo
+├── Modelos_Apresentacao/2027/                 ← modelo de PowerPoint 2027 (.potx e .pptx)
 └── Manual_Marca_Viminas_2021_markdown/        ← material sincronizado nos projetos
     ├── Manual_Viminas_2021.md                 ← manual completo (documento normativo)
     ├── images/                                ← 21 arquivos de apoio visual
@@ -98,6 +99,11 @@ As duas primeiras são as **cores institucionais** (pág. 06) — as que identif
 a Viminas. As demais paletas do manual (monocromática, tríade e complementares,
 págs. 07–08) são de apoio para peças de comunicação e **não substituem** o azul
 institucional na assinatura da marca.
+
+### Apresentações
+
+Use o [modelo de PowerPoint 2027](Modelos_Apresentacao/2027/README.md), já configurado com
+as cores, a tipografia e os logotipos deste manual.
 
 ### Tipografia — pág. 12
 
